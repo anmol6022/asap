@@ -1,9 +1,9 @@
 {
-  "name": "openclaw",
+  "name": "asap",
   "version": "2026.2.27",
-  "description": "Multi-channel AI gateway with extensible messaging integrations",
+  "description": "Multi-channel AI gateway - customized version",
   "keywords": [],
-  "homepage": "https://github.com/openclaw/openclaw#readme",
+  "homepage": "https://github.com/anmol6022/asap#readme",
   "bugs": {
     "url": "https://github.com/openclaw/openclaw/issues"
   },
@@ -11,7 +11,7 @@
   "author": "",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/openclaw/openclaw.git"
+    "url": "git+https://github.com/anmol6022/asap.git"
   },
   "bin": {
     "openclaw": "openclaw.mjs"

@@ -1,5 +1,5 @@
 # Use the official Bun image
-FROM oven/bun:1.1.27 as builder
+FROM oven/bun:1.3.14 as builder
 
 WORKDIR /usr/src/app
 
@@ -14,7 +14,7 @@ COPY . .
 RUN bun run build
 
 # Start a new runtime container
-FROM oven/bun:1.1.27-slim
+FROM oven/bun:1.3.14-slim
 
 WORKDIR /usr/src/app
 
